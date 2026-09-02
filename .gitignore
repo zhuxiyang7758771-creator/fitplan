@@ -1,0 +1,37 @@
+# ── Dependencies ──
+node_modules/
+
+# ── Web build output ──
+dist/
+dist-ssr/
+*.local
+
+# ── Logs ──
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── Editor / OS ──
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ── Stray Vite temp configs ──
+vite.config.ts.timestamp-*.mjs
+
+# ── Prebuilt APKs (regenerable via gradle) ──
+*.apk
+
+# ── Env files ──
+.env
+.env.*
+
+# 安卓原生构建产物 / 密钥 / 本机 SDK 路径见 android/.gitignore
